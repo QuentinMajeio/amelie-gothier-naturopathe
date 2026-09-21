@@ -78,7 +78,7 @@ const Hero = () => {
           className="mt-8 flex flex-col sm:flex-row items-start gap-4"
         >
           <a
-            href="#contact"
+            href="#tarifs"
             className="bg-primary text-primary-foreground px-8 py-3.5 text-sm font-body font-medium tracking-wide rounded-sm hover:opacity-90 transition-opacity"
           >
             Prendre rendez-vous
